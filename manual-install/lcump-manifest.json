@@ -1,0 +1,14 @@
+{
+    "mod":  "LCUMP",
+    "version":  "0.1.6",
+    "files":  [
+                  {
+                      "name":  "XINPUT1_3.dll",
+                      "sha256":  "FE6A27956E6AC2961FFE7C94FC59A5FE15D206FFAC921AD04F282D34896DD15A"
+                  },
+                  {
+                      "name":  "lcump.dll",
+                      "sha256":  "7729B918FAC5AFE9CD70B33CC083071D649524BEFD9E5C1C9F39CB35239E5E50"
+                  }
+              ]
+}

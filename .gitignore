@@ -1,4 +1,4 @@
-# Only the page, the pictures and the issue form belong here. The setup goes into Releases.
+# Only the page, the pictures, the issue form and the files for a manual install belong here. The setup goes into Releases.
 *
 !.gitignore
 !README.md
@@ -6,3 +6,5 @@
 !images/*.png
 !.github/
 !.github/**
+!manual-install/
+!manual-install/*

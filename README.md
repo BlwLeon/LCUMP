@@ -37,6 +37,8 @@ Only the Steam version works, no other PC version and no consoles.
 
 The launcher tells you when there is an update. To get rid of the mod, go to Settings and press Uninstall. Your game is back to normal after that.
 
+You don't want to run the setup? You can also [copy the files yourself](manual-install/README.md). The same page explains what the launcher does.
+
 ## Play together
 
 **Host:** main menu > Online Multiplayer > Host Game, invite your friend, pick a save. If the Windows firewall asks, allow it.
@@ -63,4 +65,4 @@ LCUMP is a free fan project. It has nothing to do with the LEGO Group, TT Games 
 
 Please don't sell it or upload it somewhere else, link here instead. Use it at your own risk.
 
-The libraries inside LCUMP and their licenses are listed in `THIRD-PARTY-LICENSES.txt`, in the `payload` folder next to the launcher.
+The libraries inside LCUMP and their licenses are listed in `THIRD-PARTY-LICENSES.txt`, in the `payload` folder next to the launcher and in [`manual-install`](manual-install/THIRD-PARTY-LICENSES.txt).
