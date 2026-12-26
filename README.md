@@ -1,6 +1,6 @@
 # LCUMP
 
-Online co-op for LEGO City Undercover on PC. Two players, each in their own game with the full screen. No split screen.
+Online co-op for LEGO City Undercover on PC and Mac. Two players, each in their own game with the full screen. No split screen.
 
 **This is a beta and it is not finished.** You will run into bugs. If that puts you off, come back in a few versions.
 
@@ -20,16 +20,18 @@ Online co-op for LEGO City Undercover on PC. Two players, each in their own game
 - Short cutscenes often only play for the person who started them
 - In rare cases the game crashes when you leave the city
 - Most testing happened on a home network, so tell me how it runs over the internet
+- The Mac version is brand new and has only been tried on one MacBook Air so far
 
 ## You need
 
-- Windows and the Steam version of LEGO City Undercover, for both players
+- The Steam version of LEGO City Undercover, for both players
+- Windows, or a Mac with Apple silicon (M1 or newer) and macOS 27
 - To be friends on Steam
-- The same version of LCUMP on both PCs
+- The same version of LCUMP on both computers. Windows and Mac can play together
 
 Only the Steam version works, no other PC version and no consoles.
 
-## Install
+## Install on Windows
 
 1. Download the setup from [Releases](../../releases/latest) and run it.
 2. Windows will probably say it doesn't know the program, because the setup isn't signed with a paid certificate. Click "More info", then "Run anyway". If you don't want to do that, that's fair.
@@ -38,6 +40,19 @@ Only the Steam version works, no other PC version and no consoles.
 The launcher tells you when there is an update. To get rid of the mod, go to Settings and press Uninstall. Your game is back to normal after that.
 
 You don't want to run the setup? You can also [copy the files yourself](manual-install/README.md). The same page explains what the launcher does.
+
+## Install on a Mac
+
+The game only exists for Windows. The app brings [Mach9](https://github.com/athei/mach9) to run it, so you don't need CrossOver or Rosetta. You need about 25 GB of free space.
+
+1. Download `LCUMP-0.1.6-mac.dmg` from [Releases](../../releases/latest), open it and drag LCUMP to Applications. Any other folder works too.
+2. Open LCUMP. macOS will block it, because I don't have a paid Apple developer account. Go to System Settings > Privacy & Security, scroll down and click **Open Anyway**. You only do this once.
+3. Press **Set up Steam**, sign in and install the game. This is a separate Windows Steam inside the app, a Steam for Mac you may have is not used.
+4. The mod is added when Steam is done. Then press **Play**.
+
+If macOS asks about devices on local networks, allow it. The Mac app doesn't tell you about updates yet, so look here now and then.
+
+To remove everything, delete the app and the folder `~/Library/Application Support/LCUMP`. **The game and your co-op saves are in that folder.**
 
 ## Play together
 
