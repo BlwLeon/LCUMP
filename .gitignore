@@ -1,0 +1,8 @@
+# Only the page, the pictures and the issue form belong here. The setup goes into Releases.
+*
+!.gitignore
+!README.md
+!images/
+!images/*.png
+!.github/
+!.github/**

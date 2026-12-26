@@ -1,0 +1,29 @@
+name: Something broke
+description: Crashes, things that look different for the two players, problems with the launcher
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What were you doing, and what did each of you see?
+    validations:
+      required: true
+  - type: dropdown
+    id: role
+    attributes:
+      label: Who noticed it?
+      options: [Host, The one who joined, Both, Not in co-op]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: LCUMP version
+      description: Bottom left in the launcher
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: Report
+      description: Launcher > Settings > Save report. Drag the file in here, from both PCs if you can.
