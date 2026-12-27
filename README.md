@@ -50,7 +50,7 @@ The game only exists for Windows. The app brings [Mach9](https://github.com/athe
 3. Press **Set up Steam**, sign in and install the game. This is a separate Windows Steam inside the app, a Steam for Mac you may have is not used.
 4. The mod is added when Steam is done. Then press **Play**.
 
-If macOS asks about devices on local networks, allow it. The Mac app doesn't tell you about updates yet, so look here now and then.
+If macOS asks about devices on local networks, allow it. The app tells you when there is an update, like the one for Windows.
 
 To remove everything, delete the app and the folder `~/Library/Application Support/LCUMP`. **The game and your co-op saves are in that folder.**
 
